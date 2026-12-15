@@ -1,2 +1,5 @@
 DOMAIN-SUFFIX,releases.arc.net
 DOMAIN-SUFFIX,arc.net
+DOMAIN,securetoken.googleapis.com
+DOMAIN,identitytoolkit.googleapis.com
+DOMAIN,firestore.googleapis.com

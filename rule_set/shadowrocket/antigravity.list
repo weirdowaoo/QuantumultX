@@ -61,6 +61,8 @@ DOMAIN,us-discoveryengine.mtls.googleapis.com
 DOMAIN,eu-discoveryengine.mtls.googleapis.com
 
 # Shared Google hosts also match other apps. HTTPS paths are encrypted.
+DOMAIN,lh3.googleusercontent.com
+DOMAIN,play.googleapis.com
 # Sign-in, OAuth token refresh, workforce identity and API access
 DOMAIN,accounts.google.com
 DOMAIN,oauth2.googleapis.com
